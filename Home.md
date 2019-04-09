@@ -4,5 +4,8 @@ We will put here some small bits of relevant information which later will be pub
 
 So far, the following pages are available:
 
+- [Ever Platform Metrics](https://github.com/ever-co/ever/wiki/Metrics)
+- [Ever Platform Configuration](https://github.com/ever-co/ever/wiki/Ever-Platform-Configuration)
 - [Server SSL certificates](https://github.com/ever-co/ever/wiki/Ever-Platform-Server-SSL-certificates)
 - [Ionic & Cordova Builds on Windows](https://github.com/ever-co/ever/wiki/Ionic-Cordova-Builds-on-Windows)
+- [MongoDB](https://github.com/ever-co/ever/wiki/MongoDB)
