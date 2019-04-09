@@ -1,5 +1,3 @@
-# Ever Platform Configuration
-
 ## Default
 
 We created templates & initial configuration files (with reasonable defaults) for each project in the Platform, to save your time and keep things simple.
