@@ -9,3 +9,4 @@ So far, the following pages are available:
 - [Server SSL certificates](https://github.com/ever-co/ever/wiki/Ever-Platform-Server-SSL-certificates)
 - [Ionic & Cordova Builds on Windows](https://github.com/ever-co/ever/wiki/Ionic-Cordova-Builds-on-Windows)
 - [MongoDB](https://github.com/ever-co/ever/wiki/MongoDB)
+- [Credits](https://github.com/ever-co/ever/wiki/Credits)
