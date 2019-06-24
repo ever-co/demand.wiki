@@ -9,4 +9,6 @@ Next, you may need to add VCTargetsPath environment variable with value `C:\Prog
 
 It is also possible to set VS140COMNTOOLS (e.g. to `C:\Program Files (x86)\Microsoft Visual Studio\2017\BuildTools\Common7\Tools`)
 
+See more information: https://github.com/nodejs/node-gyp#on-windows
+
 **Important Note: do NOT forget to close the console and open it again after you installed build tools because it set env vars which apply only after console restart!**
