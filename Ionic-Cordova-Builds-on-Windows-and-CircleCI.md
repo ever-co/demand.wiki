@@ -1,3 +1,5 @@
+# Windows Builds
+
 For deploying the app on the mobile device on Windows OS you should do the following steps in the folder of the app.
 
 0.  Prepare Gradle
@@ -59,3 +61,12 @@ ionic cordova run android --device
 NOTE: make sure your device is connected to the computer with USB also, ensure that Developer mode is enabled on your Android device and USB Debugging is activated.
 
 This is a link for more information: https://medium.com/@coderonfleek/debugging-an-ionic-android-app-using-chrome-dev-tools-6e139b79e8d2
+
+# CircleCI Cordova Android APK Builds
+
+We are building Android APKs for Mobile Shop, Carrier and Merchant apps on CircleCI (currently in Debug mode) and publish artifacts and they can be download from Circle using links like https://circleci.com/gh/ever-co/ever/17106#artifacts/containers/0 (where 17106 is CircleCI build number, use latest build number to get latest APKs)
+
+See the following links for how CircleCI configured: 
+- https://circleci.com/docs/2.0/language-android
+- https://softwareontheroad.com/ionic-circleci2
+- Android Docker images in Circle: https://hub.docker.com/r/circleci/android/tags/
