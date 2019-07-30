@@ -8,6 +8,6 @@ So far, the following pages are available:
 - [Ever Platform Configuration](https://github.com/ever-co/ever/wiki/Ever-Platform-Configuration)
 - [Server SSL certificates](https://github.com/ever-co/ever/wiki/Ever-Platform-Server-SSL-certificates)
 - [Node Modules Builds on Windows](https://github.com/ever-co/ever/wiki/Node-Modules-builds-on-Windows-(bcrypt,-node-sass,-etc))
-- [Ionic & Cordova Builds on Windows](https://github.com/ever-co/ever/wiki/Ionic-Cordova-Builds-on-Windows)
+- [Ionic & Cordova Builds on Windows](https://github.com/ever-co/ever/wiki/Ionic-Cordova-Builds-on-Windows-and-CircleCI)
 - [MongoDB](https://github.com/ever-co/ever/wiki/MongoDB)
 - [Credits](https://github.com/ever-co/ever/wiki/Credits)
