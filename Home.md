@@ -7,6 +7,7 @@ So far, the following pages are available:
 - [Ever Platform Metrics](https://github.com/ever-co/ever/wiki/Metrics)
 - [Ever Platform Configuration](https://github.com/ever-co/ever/wiki/Ever-Platform-Configuration)
 - [Server SSL certificates](https://github.com/ever-co/ever/wiki/Ever-Platform-Server-SSL-certificates)
+- [Symlinks on Windows](https://github.com/ever-co/ever/wiki/Symlinks-on-Windows)
 - [Node Modules Builds on Windows](https://github.com/ever-co/ever/wiki/Node-Modules-builds-on-Windows-(bcrypt,-node-sass,-etc))
 - [Ionic & Cordova Builds on Windows and CircleCI](https://github.com/ever-co/ever/wiki/Ionic-Cordova-Builds-on-Windows-and-CircleCI)
 - [MongoDB](https://github.com/ever-co/ever/wiki/MongoDB)
