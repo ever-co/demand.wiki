@@ -1,3 +1,14 @@
+## Clone with Symlinks support
+
+Version 0.3 (current) of Ever Platform is using symlinks.  
+Because of that, it's important to clone the repo with symlinks enabled, like:
+```
+git clone -c core.symlinks=true --recursive https://github.com/ever-co/ever.git
+```
+**IMPORTANT**: on Windows, you may need to clone from an elevated command prompt ("Run as Administrator")
+
+## Recreate symlinks (if the clone does not work well for you)
+
 In some cases cloning the repo with symlinks cause issues on Windows PCs (we were unable identity why exactly that happens).
 
 So, this is a full list of commands useful to "recreate" symlinks (run from Console running as Administrator on Windows from root of the mono-repo):
