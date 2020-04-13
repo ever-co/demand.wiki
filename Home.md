@@ -5,6 +5,7 @@ We will put here some small bits of relevant information which later will be pub
 So far, the following pages are available:
 
 - [Licensing](https://github.com/ever-co/ever/wiki/Licensing)
+- [Customization and Sponsorship](https://github.com/ever-co/ever/wiki/Customization-and-Sponsorship)
 - [Ever Platform Metrics](https://github.com/ever-co/ever/wiki/Metrics)
 - [Ever Platform Configuration](https://github.com/ever-co/ever/wiki/Ever-Platform-Configuration)
 - [Server SSL certificates](https://github.com/ever-co/ever/wiki/Ever-Platform-Server-SSL-certificates)
