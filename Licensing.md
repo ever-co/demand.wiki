@@ -16,3 +16,6 @@ Our commercial licenses are required, for example, if you don't want to release 
 
 **Q:** Can I use the same brand name or Logo, i.e. "Ever"  
 **A:** No, we hold a registered trademark Ever® and you can't use it without written permission. You need to replace our logo and brand name with your own in all apps of the platform!
+
+**Q:** Can I use Ever Platform software for **free**?  
+**A:** Yes, as long as you can comply with AGPLv3 license requirements, you can use our software for free!
