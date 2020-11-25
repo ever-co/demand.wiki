@@ -8,7 +8,7 @@ _**IMPORTANT: below is not legal advice. Please consult your lawyer about licens
 
 One of the main requirements for usage of the AGPLv3 open-source software is to keep changes in the source code under the same license and make them public. For example, make a public fork on Github of our repositories and do changes there. Do not modify or remove the AGPL v3 license from your fork!
 
-We decided to go with the AGPLv3 license for the same reasons many other companies who build true open-source software make the same choice. For example, see the recent move of Plausible described here: https://plausible.io/blog/open-source-licenses (some text below adapted from that blog post)
+We decided to go with the AGPLv3 license for the same reasons many other companies who build true open-source software make the same choice. For example, see the recent move of Plausible described here: <https://plausible.io/blog/open-source-licenses> (some text below adapted from that blog post)
 
 ### Benefits of the AGPLv3
 
@@ -27,10 +27,12 @@ So how can a corporation commercialize a FOSS project without open-sourcing thei
 
 Our commercial licenses are required, for example, if you don't want to release your code changes as open-source (e.g. you want to keep code private). We encourage everyone to use our open-source versions to benefit the community (and as a result make our platform better).
 
+You can check more information about our Commercial Licenses and they cost at <https://ever.co/pricing>
+
 ## FAQ
 
-**Q:** Can I use the same brand name or Logo, i.e. "Ever"  
-**A:** No, we hold a registered trademark Ever® and you can't use it without written permission. You need to replace our logo and brand name with your own in all apps of the platform!
+**Q:** Can I use the same brand name or Logo, i.e. "Ever" or "Gauzy"? 
+**A:** No, we hold a registered trademark **Ever®** and we have used **Gauzy™** trademark and you can't use any of our trademarks without written permission. You need to replace our logo and brand name with your own in all apps of the platform!
 
-**Q:** Can I use Ever Platform software for **free**?  
+**Q:** Can I use Ever Platform or Gauzy Platform software for **free**?  
 **A:** Yes, as long as you can comply with AGPLv3 license requirements, you can use our software for free!
