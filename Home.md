@@ -15,3 +15,4 @@ So far, the following pages are available:
 - [Using Docker](https://github.com/ever-co/ever/wiki/Docker)
 - [MongoDB](https://github.com/ever-co/ever/wiki/MongoDB)
 - [Credits](https://github.com/ever-co/ever/wiki/Credits)
+- [Metrics](https://github.com/ever-co/ever/wiki/Metrics)
