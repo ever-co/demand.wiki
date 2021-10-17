@@ -27,7 +27,12 @@ So how can a corporation commercialize a FOSS project without open-sourcing thei
 
 Our commercial licenses are required, for example, if you don't want to release your code changes as open-source (e.g. you want to keep code private). We encourage everyone to use our open-source versions to benefit the community (and as a result make our platform better).
 
-You can check more information about our Commercial Licenses and they cost at <https://ever.co/pricing>
+You can check more information about our Commercial Licenses and costs at <https://ever.co/pricing>.
+
+Usually what we suggest to everyone who is interested in commercial edition is the following:
+- First, decide if you can release your code changes as open-source or you can't.
+- If you can release your changes as open-source (under the same AGPLv3, with our copyright/notices and other requirements), your costs will be essentially 0. You don't need to buy a commercial license.
+- If you can't release your changes open-source (i.e. want to keep changes private), understand the pricing of our software (<https://ever.co/pricing>), take community edition (open-source code in this Github repo), and build your solution. You do NOT need to buy a license during development, you can very well **develop** (i.e. run locally) everything for X months without a need to buy our commercial licenses. When you are ready to launch your solution (e.g. start providing access for your customers to your solution), please approach us and we will work out the best pricing structure for your business. Maximum it will be prices highlighted on our site, but we most probably will be able to suggest something better, specifically for your use case!
 
 ## Whitelabel
 
@@ -53,5 +58,5 @@ Few more examples:
 **Q:** Can I use the same brand name or Logo, i.e. "Ever" or "Gauzy"?  
 **A:** No, we hold a registered trademark **Ever®** and we have used **Gauzy™** trademark and you can't use any of our trademarks without written permission. You need to replace our logo and brand name with your own in all apps of the platform!
 
-**Q:** Can I use Ever Platform or Gauzy Platform software for **free**?  
+**Q:** Can I use Ever Demand Platform or Gauzy Platform software for **free**?  
 **A:** Yes, as long as you can comply with AGPLv3 license requirements, you can use our software for free!
