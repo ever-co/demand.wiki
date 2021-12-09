@@ -1,8 +1,8 @@
-## Default
+## Default Configurations
 
 We created templates & initial configuration files (with reasonable defaults) for each project in the Platform, to save your time and keep things simple.
 
-In the Angular based projects, the "standard" environment configuration files `environment.ts` and `environment.prod.ts` will be auto-generated from .env file (if it exists) or from default settings on the first app run.
+In the Angular-based projects, the "standard" environment configuration files `environment.ts` and `environment.prod.ts` will be auto-generated from .env file (if it exists) or from default settings on the first app run.
 
 So, the following files will be auto-generated:
 
@@ -13,6 +13,13 @@ So, the following files will be auto-generated:
 -   in Merchant App: `./merchant/tablet-ionic/src/environments/environment.ts` and `./merchant/tablet-ionic/src/environments/environment.prod.ts`
 
 Note: you should never edit auto-generated files above and instead you should edit relevant .env files for custom configurations, see more details below.
+
+## Default Ports
+
+- REST API over HTTP - Port 5500 (normally will be mapped to 443 with SSL termination)
+- REST API over HTTPS - Port 2087 (disabled by default because termination with SSL not recommended in NodeJS processes)
+- GraphQL API - Port 8443
+- GraphQL WebSocket Subscriptions over HTTP - 2086
 
 ## Custom / Manual
 
