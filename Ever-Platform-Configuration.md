@@ -16,10 +16,10 @@ Note: you should never edit auto-generated files above and instead you should ed
 
 ## Default Ports
 
-- REST API over HTTP - Port 5500 (normally will be mapped to 443 with SSL termination)
-- REST API over HTTPS - Port 2087 (disabled by default because termination with SSL not recommended in NodeJS processes)
-- GraphQL API - Port 8443
-- GraphQL WebSocket Subscriptions over HTTP - 2086
+- **REST API over HTTP** - Port `5500` (normally will be mapped to 443 with SSL termination)
+- **REST API over HTTPS** - Port `2087` (disabled by default because termination with SSL not recommended in NodeJS processes)
+- **GraphQL API over HTTP** - Port `8443`
+- **GraphQL WebSocket Subscriptions over HTTP** - Port `2086`
 
 ## Custom / Manual
 
