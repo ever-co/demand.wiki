@@ -4,7 +4,11 @@ We have Docker images published into:
 - https://hub.docker.com/u/everco
 - https://github.com/orgs/ever-co/packages
 
-To build such images on each release (push to `master` branch), we are using relevant [Github Action](https://github.com/ever-co/ever/blob/develop/.github/workflows/docker-build-publish.yml).
+How does it work?
+
+* To build such images on each release (push to `master` branch), we are using relevant [Github Action](https://github.com/ever-co/ever/blob/develop/.github/workflows/docker-build-publish.yml). 
+* See also [this folder](https://github.com/ever-co/ever-demand/tree/develop/.deploy) to understand how our docker containers are built.
+* In addition, you can review [Github Action workflow](https://github.com/ever-co/ever-demand/blob/develop/.github/workflows/deploy-do.yml) to see what env vars we pass to the docker containers running in k8s.
 
 ### Using local images
 
@@ -40,7 +44,7 @@ For example:
 docker run --rm -it --entrypoint=sh ghcr.io/ever-co/ever-api
 ```
 
-To just run the same image without specifying entrypoint:
+To just run the same image without specifying an `entrypoint`:
 
 ```
 docker run --rm -it ghcr.io/ever-co/ever-api
@@ -48,5 +52,5 @@ docker run --rm -it ghcr.io/ever-co/ever-api
 
 ### Configuration Notes
 
-Currently, you need to setup a `.env` file containing all the necessary environment variables. You can use the existing `.env.template`.
-Set up `.env` using `cp .env.template .env`.
+* Currently, you need to setup a `.env` file containing all the necessary environment variables. 
+* You can use the existing `.env.template` from `/packages/core` folder. Set up `.env` using `cp .env.template .env` and adjust required env vars values.
