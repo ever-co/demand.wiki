@@ -55,8 +55,14 @@ Few more examples:
 
 ## FAQ
 
-**Q:** Can I use the same brand name or Logo, i.e. "Ever" or "Gauzy"?  
-**A:** No, we hold a registered trademark **Ever®** and we have used **Gauzy™** trademark and you can't use any of our trademarks without written permission. You need to replace our logo and brand name with your own in all apps of the platform!
+**Q:** Can I use the same brand name or Logo, i.e. "Ever" or "Ever Demand" or "Gauzy"?  
+**A:** No, we hold a registered trademark **Ever®** and we have used **Ever Demand** and **Gauzy™** trademarks and you can't use any of our trademarks without written permission. You need to replace our logo and brand name with your own in all apps on the platform!
 
-**Q:** Can I use Ever Demand Platform or Gauzy Platform software for **free**?  
+**Q:** Can I use Ever Demand Platform or Ever Gauzy Platform software for **free**?  
 **A:** Yes, as long as you can comply with AGPLv3 license requirements, you can use our software for free!
+
+**Q:** Is there any difference in code between commercial and open-source editions?  
+**A:** At the moment, both editions have exactly the same source code. So essentially you only need to pay for a license when you need it and you don't need to think about code is different depending on your license/edition.
+
+**Q:** Is there support & maintenance?  
+**A:** Yes we have software engineers who can help you, rates are 25-45$ per hour, please contact us at ever@ever.tech to get more information. However please note that our platforms are extremely complex/technical and it's usually best to have a full-time developer(s) who will work on customizations for the long-term/full-time for you. Simply put - if you don't have a developer(s) or can't afford to hire one full-time, we would suggest looking at other platforms instead of our solutions.
