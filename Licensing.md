@@ -2,9 +2,13 @@
 
 **Please make sure you read our official information about the licenses [here](https://github.com/ever-co/ever-demand/blob/develop/LICENSE.md).** 
 
-_**IMPORTANT: below is not legal advice. Please consult your lawyer about licensing & usage of open-source software!**_
+Ever Gauzy Platform and Ever Demand Platform are dual-licensed under GNU AGPL v3 and commercial licenses.
+
+_**IMPORTANT: below is not legal advice. Please consult your lawyer / your own attorney for legal advice about licensing & usage of open-source software! Purchasing a commercial license from Ever Co. LTD removes the GNU AGPL v3 obligations from Ever Gauzy or Ever Demand software.**_
 
 ## Our Open-Source Licenses
+
+If you distribute, host, or create derivative works of the Ever Gauzy Platform and Ever Demand Platform software over the network, the GNU AGPL v3 license requires that you also distribute the complete, corresponding source code of the combined work under the same GNU AGPL v3 license. This requirement applies whether or not you modified our platforms. Please consult the license [here](https://www.gnu.org/licenses/agpl-3.0.en.html) or review the FAQs below.
 
 One of the main requirements for usage of the AGPLv3 open-source software is to keep changes in the source code under the same license and make them public. For example, make a public fork on Github of our repositories and do changes there. Do not modify or remove the AGPL v3 license from your fork!
 
@@ -12,8 +16,8 @@ We decided to go with the AGPLv3 license for the same reasons many other compani
 
 ### Benefits of the AGPLv3
 
-AGPL is designed to ensure corporations contribute back to the open-source community, e.g. when running the software as a service in the cloud.
-If you used AGPL-licensed code in your web service in the cloud, you are required to open source it. It basically prevents corporations that never had any intention to contribute to open source from profiting from the open-source work.
+AGPL is designed to ensure corporations contribute back to the open-source community, e.g., when running the software as a service in the cloud.
+If you used AGPL-licensed code in your web service in the cloud, you are required to open-source it. It prevents corporations that never had any intention to contribute to open source from profiting from the open-source work.
 
 ### Some restrictions with the AGPLv3
 
@@ -55,14 +59,14 @@ Few more examples:
 
 ## FAQ
 
-**Q:** Can I use the same brand name or Logo, i.e. "Ever" or "Ever Demand" or "Gauzy"?  
-**A:** No, we hold a registered trademark **Ever®** and we have used **Ever Demand** and **Gauzy™** trademarks and you can't use any of our trademarks without written permission. You need to replace our logo and brand name with your own in all apps on the platform!
+**Q:** Can I use the same brand name or Logo, e.g., "Ever" or "Ever Demand" or "Ever Gauzy" or "Gauzy" etc.?  
+**A:** No, we hold a registered trademark **Ever®**, and we have used **Ever Demand™** and **Ever Gauzy™** trademarks, and you can't use any of our trademarks without written permission. You must replace our logo and brand name with your own in all apps on the platform!
 
 **Q:** Can I use Ever Demand Platform or Ever Gauzy Platform software for **free**?  
-**A:** Yes, as long as you can comply with AGPLv3 license requirements, you can use our software for free!
+**A:** Yes, as long as you comply with AGPLv3 license requirements, you can use our software for free!
 
 **Q:** Is there any difference in code between commercial and open-source editions?  
-**A:** At the moment, both editions have exactly the same source code. So essentially you only need to pay for a license when you need it and you don't need to think about code is different depending on your license/edition.
+**A:** No, both editions currently have the same source code. So essentially, you only need to pay for a license when you need it, and you don't need to think about code is different depending on your license/edition.
 
 **Q:** Is there support & maintenance?  
-**A:** Yes we have software engineers who can help you, rates are 25-45$ per hour, please contact us at ever@ever.tech to get more information. However please note that our platforms are extremely complex/technical and it's usually best to have a full-time developer(s) who will work on customizations for the long-term/full-time for you. Simply put - if you don't have a developer(s) or can't afford to hire one full-time, we would suggest looking at other platforms instead of our solutions.
+**A:** Yes, we have software engineers who can help you; rates are 25-45$ per hour, don't hesitate to contact us at <ever@ever.tech> to get more information. However, please note that our platforms are extremely complex/technical, and it's usually best to have a full-time developer(s) who will work on customizations for the long-term/full-time for you. Simply put - if you don't have a developer(s) or can't afford to hire one full-time, we suggest looking at other platforms instead of our solutions.
